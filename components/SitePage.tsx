@@ -17,6 +17,7 @@ import ProjectContent from './pages/ProjectContent';
 import ProductsContent from './pages/ProductsContent';
 import CareersContent from './pages/CareersContent';
 import ContactContent from './pages/ContactContent';
+import { PrivacyNotice, TermsOfService } from './pages/LegalContent';
 
 const contentPages = {
   '': HomeContent,
@@ -26,6 +27,8 @@ const contentPages = {
   products: ProductsContent,
   careers: CareersContent,
   contact: ContactContent,
+  'privacy-notice': PrivacyNotice,
+  'terms-of-service': TermsOfService,
 } satisfies Record<StaticPagePath, ComponentType>;
 
 export default function SitePage({ path }: { path: string }) {

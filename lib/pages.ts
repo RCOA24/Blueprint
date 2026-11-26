@@ -15,6 +15,8 @@ const descriptions: Record<string, string> = {
     'Explore careers with Blueprint Group across construction, design and fencing in the Cayman Islands.',
   contact:
     'Contact Blueprint Group in Grand Cayman to discuss your project, product enquiry or appointment request.',
+  'privacy-notice': 'Read how Blueprint Group collects, uses and protects personal information.',
+  'terms-of-service': 'Read the terms governing Blueprint Group services and use of this website.',
 };
 const titles = {
   '': 'Design. Build. Manage.',
@@ -24,6 +26,8 @@ const titles = {
   products: 'Products',
   careers: 'Careers',
   contact: 'Contact',
+  'privacy-notice': 'Privacy Notice',
+  'terms-of-service': 'Terms of Service',
 } as const;
 export type StaticPagePath = keyof typeof titles;
 type PageMetadata = { title: string; description: string };
