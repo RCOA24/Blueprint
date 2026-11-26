@@ -181,6 +181,44 @@ p {
   line-height: 1;
   font-weight: 400;
 }
+.text-link .arrow {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #c9d1d0;
+  border-radius: 50%;
+  font-size: 18px;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.text-link:hover .arrow,
+.text-link:focus-visible .arrow,
+.catalog a:hover .text-link .arrow,
+.catalog a:focus-visible .text-link .arrow {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+}
+.btn .arrow {
+  transition: transform 0.2s;
+}
+.btn:hover .arrow,
+.btn:focus-visible .arrow {
+  transform: translate(3px, -3px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn .arrow,
+  .text-link .arrow,
+  .service-row .arrow,
+  .project-card .image .arrow {
+    transition: none;
+  }
+  .btn:hover .arrow,
+  .btn:focus-visible .arrow {
+    transform: none;
+  }
+}
 .skip {
   position: fixed;
   top: -100px;
@@ -418,7 +456,8 @@ p {
   font-size: 18px;
   transition: all 0.2s;
 }
-.service-row:hover .arrow {
+.service-row:hover .arrow,
+.service-row:focus-visible .arrow {
   background: var(--blue);
   color: white;
   border-color: var(--blue);
@@ -458,6 +497,15 @@ p {
   height: 40px;
   display: grid;
   place-items: center;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.project-card:hover .image .arrow,
+.project-card:focus-visible .image .arrow {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
 }
 .meta {
   font-size: 10px;
@@ -491,15 +539,21 @@ p {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(35px, 6vw, 90px);
-  align-items: stretch;
+  align-items: start;
 }
 .careers-layout h2 {
   margin-bottom: 24px;
-  font-size: clamp(28px, 3vw, 38px);
+  font-size: clamp(30px, 3vw, 38px);
+}
+.careers-card:first-child h2 {
+  font-size: clamp(36px, 4vw, 50px);
+}
+.careers-card:first-child p {
+  font-size: clamp(17px, 1.5vw, 20px);
 }
 .careers-card {
-  background: #eef1ed;
-  padding: clamp(28px, 4vw, 55px);
+  max-width: 540px;
+  margin-inline: auto;
 }
 .careers-card p:last-child {
   margin-bottom: 0;
@@ -917,6 +971,13 @@ dialog img {
 .contact-info > div {
   padding: 23px 0;
   border-bottom: 1px solid var(--line);
+}
+.contact-map {
+  display: block;
+  width: 100%;
+  height: 260px;
+  margin-top: 16px;
+  border: 0;
 }
 .contact-info h3 {
   font-size: 11px;

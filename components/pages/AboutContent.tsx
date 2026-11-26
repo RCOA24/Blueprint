@@ -14,8 +14,8 @@ export default function AboutContent() {
         <div className="wrap split">
           <img
             className="split-image"
-            src={'/assets/' + 'about-us-1.jpg'}
-            alt="A construction professional reviewing project drawings"
+            src={'/assets/' + 'gallery-6.jpg'}
+            alt="Construction workers building foundations on site"
           />
           <div>
             <p className="eyebrow">Our story</p>
