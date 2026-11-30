@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { services } from '@/lib/services';
-import { addressLines, googleMapsEmbedUrl, googleMapsUrl } from '@/lib/contact';
+import { addressLines } from '@/lib/contact';
 import { recipient } from '@/lib/email';
 
 function caymanToday(): string {
@@ -129,16 +129,6 @@ export default function AppointmentForm() {
                 </span>
               ))}
             </p>
-            <a href={googleMapsUrl} target="_blank" rel="noopener noreferrer">
-              View on Google Maps <span aria-hidden="true">↗</span>
-            </a>
-            <iframe
-              className="contact-map"
-              title="Map showing Blueprint Group's address"
-              src={googleMapsEmbedUrl}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
           </div>
         </div>
         <form

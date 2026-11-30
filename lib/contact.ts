@@ -14,9 +14,3 @@ export const addressLines = [
   `${contactAddress.postalCode}, ${contactAddress.country}`,
 ];
 
-const mapQuery = encodeURIComponent(
-  `${contactAddress.unit}, ${contactAddress.building}, ${contactAddress.street}, ${contactAddress.square}, ${contactAddress.city}, ${contactAddress.country}`,
-);
-export const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
-export const googleMapsEmbedUrl = `https://maps.google.com/maps?q=${mapQuery}&output=embed`;
-
